@@ -1,0 +1,994 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>高中物理「光」知识点完整归纳 | 人教版 选择性必修一</title>
+<style>
+  :root {
+    --p: #1a237e; --pl: #3949ab; --ac: #ff6f00; --bg: #f5f5f5;
+    --card: #fff; --t: #212121; --ts: #616161; --b: #e0e0e0;
+    --s: #2e7d32; --w: #ef6c00; --sh: 0 2px 8px rgba(0,0,0,.1);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:"Microsoft YaHei","PingFang SC",sans-serif;background:var(--bg);color:var(--t);line-height:1.8;font-size:15px}
+
+  .hero{
+    background:linear-gradient(135deg,#0d47a1,#1a237e 40%,#283593 70%,#1a237e);
+    color:#fff;padding:48px 20px 40px;text-align:center;position:relative;overflow:hidden
+  }
+  .hero h1{font-size:2.4em;font-weight:700;letter-spacing:2px;position:relative}
+  .hero .sub{opacity:.9;margin-top:8px;position:relative}
+
+  .nav{background:#fff;position:sticky;top:0;z-index:100;box-shadow:var(--sh);display:flex;flex-wrap:wrap;gap:4px;justify-content:center;padding:10px 20px}
+  .nav a{padding:6px 16px;border-radius:20px;text-decoration:none;color:var(--p);font-size:.88em;font-weight:500;transition:.2s;white-space:nowrap}
+  .nav a:hover{background:#e8eaf6}
+
+  .sec{max-width:1100px;margin:28px auto;padding:0 20px}
+  .sec-t{display:flex;align-items:center;gap:12px;margin-bottom:16px;padding-bottom:10px;border-bottom:3px solid var(--p)}
+  .sec-t .icon{width:44px;height:44px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.4em;color:#fff;flex-shrink:0}
+  .sec-t h2{font-size:1.5em;color:var(--p)}
+  .sec-t .en{font-size:.75em;color:var(--ts);font-weight:normal;margin-left:8px}
+
+  .card{background:var(--card);border-radius:12px;box-shadow:var(--sh);padding:24px;margin-bottom:18px;border-left:4px solid var(--p);transition:.2s}
+  .card:hover{box-shadow:0 8px 32px rgba(0,0,0,.12)}
+  .card h3{color:var(--p);font-size:1.15em;margin-bottom:10px;display:flex;align-items:center;gap:8px}
+  .card h3 .tag{font-size:.7em;background:#e8eaf6;color:var(--p);padding:2px 10px;border-radius:12px;font-weight:normal}
+
+  .fg{display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:14px;margin:12px 0}
+  .fc{background:linear-gradient(135deg,#fafafa,#f0f0f0);border-radius:10px;padding:18px 20px;border:1px solid #e0e0e0}
+  .fc .lb{font-size:.78em;color:var(--ac);font-weight:700;letter-spacing:1px;margin-bottom:6px}
+  .fc .fm{font-size:1.25em;font-weight:700;color:var(--p);font-family:"Cambria Math","Times New Roman",serif;padding:6px 0}
+  .fc .ds{font-size:.85em;color:var(--ts);margin-top:4px}
+  .fc.hl{border:2px solid var(--ac);background:linear-gradient(135deg,#fff8e1,#fff3e0);box-shadow:0 0 0 3px rgba(255,111,0,.1)}
+
+  .tb{width:100%;border-collapse:collapse;font-size:.92em;margin:12px 0}
+  .tb th,.tb td{border:1px solid var(--b);padding:10px 14px;text-align:left}
+  .tb th{background:#e8eaf6;color:var(--p);font-weight:600}
+  .tb tr:nth-child(even) td{background:#fafafa}
+  .tb tr:hover td{background:#e3f2fd}
+
+  .cg{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:12px 0}
+  @media(max-width:700px){.cg{grid-template-columns:1fr}}
+  .cc{border-radius:12px;padding:20px;border:1px solid var(--b)}
+  .cc.l{background:#e3f2fd;border-left:4px solid #1565c0}
+  .cc.r{background:#fce4ec;border-left:4px solid #c62828}
+
+  .tip{background:#e8f5e9;border-left:4px solid #2e7d32;border-radius:8px;padding:14px 18px;margin:12px 0;font-size:.9em}
+  .tip strong{color:#1b5e20}
+  .warn{background:#fff3e0;border-left:4px solid #ef6c00;border-radius:8px;padding:14px 18px;margin:12px 0;font-size:.9em}
+  .warn strong{color:#e65100}
+  .exam{background:#e8eaf6;border-left:4px solid #3949ab;border-radius:8px;padding:18px 20px;margin:14px 0;font-size:.92em}
+  .exam h4{color:#1a237e;margin-bottom:8px}
+  .exam .ans{background:#c8e6c9;padding:10px 14px;border-radius:6px;margin-top:8px;font-size:.88em}
+  .ans summary{font-weight:700;cursor:pointer;color:#1b5e20}
+  .ans details{margin-top:6px}
+
+  .anim-wrap{border-radius:12px;overflow:hidden;margin:14px 0;background:#111;display:flex;justify-content:center}
+  canvas{display:block}
+
+  .sum-strip{background:linear-gradient(135deg,#1a237e,#283593);color:#fff;border-radius:12px;padding:24px 28px;margin:28px auto;max-width:1100px}
+  .sum-strip h3{font-size:1.2em;margin-bottom:12px}
+  .sum-strip .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+  .sum-strip h4{color:#ffcc80;margin-bottom:6px;font-size:.95em}
+  .sum-strip ul{list-style:none;font-size:.85em;opacity:.9;line-height:1.9}
+
+  .kdt{background:#fff3e0;border:2px solid #ef6c00;border-radius:12px;padding:20px;margin:14px 0}
+  .kdt h4{color:#e65100;margin-bottom:8px}
+  .kdt .stars{color:#ff6f00;font-size:1.2em}
+
+  .footer{text-align:center;padding:24px;color:var(--ts);font-size:.82em}
+
+  @media(max-width:600px){.hero h1{font-size:1.6em}.fg{grid-template-columns:1fr}.nav a{font-size:.8em;padding:4px 10px}}
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <h1>💡 光 — 知识点完整归纳</h1>
+  <p class="sub">人教版 · 高中物理 · 选择性必修一 · 第四章</p>
+  <p style="font-size:.85em;opacity:.75;margin-top:6px;position:relative;">折射 · 全反射 · 干涉 · 衍射 · 偏振 · 色散 · 激光 · 高考真题</p>
+</div>
+
+<nav class="nav">
+  <a href="#s1">折射定律</a> <a href="#s2">折射率</a> <a href="#s3">全反射</a>
+  <a href="#s4">干涉</a> <a href="#s5">衍射</a> <a href="#s6">偏振</a>
+  <a href="#s7">色散</a> <a href="#s8">激光</a> <a href="#s9">变化规律</a>
+  <a href="#s10">高频考点</a> <a href="#s11">高考真题</a> <a href="#formula">公式总表</a>
+</nav>
+
+<!-- ============ SECTION 1: 折射定律 ============ -->
+<div id="s1" class="sec"><div class="sec-t">
+  <div class="icon" style="background:linear-gradient(135deg,#1565c0,#1976d2)">①</div>
+  <h2>光的折射定律 <span class="en">Snell's Law</span></h2>
+</div>
+<div class="card">
+  <h3>📐 折射定律（斯涅耳定律）</h3>
+  <div class="fg">
+    <div class="fc hl"><div class="lb">核心公式</div><div class="fm">n₁·sinθ₁ = n₂·sinθ₂</div><div class="ds">折射光线在入射面内</div></div>
+    <div class="fc"><div class="lb">比例形式</div><div class="fm">sinθ₁/sinθ₂ = n₂/n₁ = v₁/v₂</div><div class="ds">入射角正弦与折射角正弦之比</div></div>
+  </div>
+  <div class="anim-wrap"><canvas id="c-refract" width="560" height="340"></canvas></div>
+  <p style="text-align:center;font-size:.82em;color:var(--ts);margin-top:4px;">🖱️ 拖动入射光线看折射变化 &nbsp;|&nbsp; <b>n₂ > n₁</b>：折向法线；<b>n₂ < n₁</b>：折离法线</p>
+  <table class="tb">
+    <tr><th>概念</th><th>含义</th></tr>
+    <tr><td>光密介质</td><td>折射率 n 较大，光速 v 较小</td></tr>
+    <tr><td>光疏介质</td><td>折射率 n 较小，光速 v 较大</td></tr>
+    <tr><td>口诀</td><td>"光疏入光密，靠近法线折"</td></tr>
+  </table>
+</div>
+</div>
+
+<!-- ============ SECTION 2: 折射率 ============ -->
+<div id="s2" class="sec"><div class="sec-t">
+  <div class="icon" style="background:linear-gradient(135deg,#283593,#3949ab)">②</div>
+  <h2>折射率 <span class="en">Refractive Index</span></h2>
+</div>
+<div class="card">
+  <h3>🔢 定义与计算 <span class="tag">核心</span></h3>
+  <div class="fg">
+    <div class="fc hl"><div class="lb">定义式</div><div class="fm">n = c / v</div><div class="ds">n > 1，由介质和光的频率决定</div></div>
+    <div class="fc"><div class="lb">测定式</div><div class="fm">n = sinθ₁ / sinθ₂</div><div class="ds">光从真空（空气）射入介质</div></div>
+    <div class="fc"><div class="lb">相对折射率</div><div class="fm">n₂₁ = n₂/n₁ = v₁/v₂</div><div class="ds">介质2相对于介质1</div></div>
+    <div class="fc"><div class="lb">光程</div><div class="fm">Δ = n · L</div><div class="ds">光程 = 折射率 × 几何路程</div></div>
+    <div class="fc hl"><div class="lb">★ 介质中波长（图里这个）</div><div class="fm">λ' = λ / n</div><div class="ds">频率 f 不变，n>1 → λ'<λ</div></div>
+    <div class="fc"><div class="lb">★ 介质中光速</div><div class="fm">v = c / n &nbsp;=&nbsp; λ' · f</div><div class="ds">f 由光源决定，进入介质不变</div></div>
+  </div>
+  <table class="tb">
+    <tr><th>介质</th><th>n</th><th>介质</th><th>n</th></tr>
+    <tr><td>真空</td><td>1</td><td>水</td><td>≈1.33</td></tr>
+    <tr><td>空气</td><td>≈1.0003</td><td>玻璃</td><td>1.5~1.9</td></tr>
+    <tr><td>冰</td><td>≈1.31</td><td>金刚石</td><td>≈2.42</td></tr>
+  </table>
+  <div class="warn"><strong>⚠️ n 由介质和光的频率决定，与入射角无关！f 越高（紫光）n 越大。</strong></div>
+</div>
+</div>
+
+<!-- ============ SECTION 3: 全反射 ============ -->
+<div id="s3" class="sec"><div class="sec-t">
+  <div class="icon" style="background:linear-gradient(135deg,#00695c,#00897b)">③</div>
+  <h2>全反射 <span class="en">Total Internal Reflection</span></h2>
+</div>
+<div class="card">
+  <h3>🪞 条件与临界角</h3>
+  <div class="fg">
+    <div class="fc hl"><div class="lb">临界角</div><div class="fm">sin C = 1/n = n₂/n₁</div><div class="ds">从介质射入真空（空气）</div></div>
+    <div class="fc"><div class="lb">全反射条件（缺一不可）</div><div class="fm" style="font-size:1.05em">① 光密→光疏<br>② θ₁ ≥ C</div><div class="ds"></div></div>
+  </div>
+  <div class="anim-wrap"><canvas id="c-tir" width="560" height="300"></canvas></div>
+  <p style="text-align:center;font-size:.82em;color:var(--ts);margin-top:4px;">🖱️ 拖动增大入射角 — 观察折射→临界→全反射</p>
+  <table class="tb">
+    <tr><th>介质(n)</th><th>水(1.33)</th><th>玻璃(1.5)</th><th>金刚石(2.42)</th></tr>
+    <tr><th>C(射入空气)</th><td>≈48.8°</td><td>≈41.8°</td><td>≈24.4°</td></tr>
+  </table>
+  <div class="tip"><strong>🔍 应用：</strong>光纤（内芯n₁>包层n₂）、全反射棱镜、海市蜃楼</div>
+</div>
+</div>
+
+<!-- ============ SECTION 4: 干涉 ============ -->
+<div id="s4" class="sec"><div class="sec-t">
+  <div class="icon" style="background:linear-gradient(135deg,#e65100,#f57c00)">④</div>
+  <h2>光的干涉 <span class="en">Interference</span></h2>
+</div>
+<!-- 干涉条件 -->
+<div class="card">
+  <h3>✅ 产生稳定干涉的条件</h3>
+  <div class="cg">
+    <div class="cc l"><strong>必要条件</strong><ul style="margin-top:8px;padding-left:18px;line-height:2;"><li>频率相同</li><li>振动方向相同</li><li>相位差恒定（相干光源）</li></ul></div>
+    <div class="cc r"><strong>加强/减弱条件（光程差δ）</strong><ul style="margin-top:8px;padding-left:18px;line-height:2;"><li><b>加强（明纹）</b>：δ = ±kλ (k=0,1,2,…)</li><li><b>减弱（暗纹）</b>：δ = ±(2k+1)λ/2 (k=0,1,2,…)</li></ul></div>
+  </div>
+</div>
+<!-- 杨氏双缝 -->
+<div class="card">
+  <h3>🔬 杨氏双缝干涉 <span class="tag">★★★★★</span></h3>
+  <div class="fg">
+    <div class="fc hl"><div class="lb">条纹间距（最重要）</div><div class="fm">Δx = L·λ / d</div><div class="ds">L:缝到屏距离 | d:双缝间距 | λ:波长</div></div>
+    <div class="fc"><div class="lb">明纹位置（中心）</div><div class="fm">x = ±k·Lλ/d (k=0,1,2,…)</div><div class="ds">k=0为中央明纹</div></div>
+    <div class="fc"><div class="lb">暗纹位置（中心）</div><div class="fm">x = ±(2k−1)·Lλ/(2d) (k=1,2,…)</div><div class="ds">第k级暗纹</div></div>
+    <div class="fc"><div class="lb">光程差（近轴）</div><div class="fm">δ = d·sinθ ≈ d·x/L</div><div class="ds">L≫d时近似</div></div>
+    <div class="fc hl"><div class="lb">★ 装置浸入液体（n>1）</div><div class="fm">λ' = λ/n，Δx' = Lλ'/d = Δx/n</div><div class="ds">λ变小→Δx变小→条纹变密</div></div>
+    <div class="fc"><div class="lb">★ 遮一缝+加薄片（厚e,n）</div><div class="fm">附加光程差 = (n−1)e</div><div class="ds">条纹向盖片一侧移动</div></div>
+  </div>
+  <!-- 双缝干涉动画 -->
+  <div class="anim-wrap"><canvas id="c-double" width="700" height="350"></canvas></div>
+  <p style="text-align:center;font-size:.82em;color:var(--ts);margin-top:4px;">🎬 实时双缝干涉模拟：波长/缝距可调，右侧为屏上条纹</p>
+  <div style="display:flex;gap:16px;flex-wrap:wrap;margin-top:10px;align-items:center;justify-content:center;font-size:.85em;">
+    <label>波长 λ: <input type="range" id="d-lambda" min="380" max="780" value="550" step="10" oninput="updateDouble()"><span id="d-lambda-v">550nm</span></label>
+    <label>缝距 d(mm): <input type="range" id="d-d" min="0.10" max="0.80" value="0.30" step="0.02" oninput="updateDouble()"><span id="d-d-v">0.30</span></label>
+    <label>颜色: <select id="d-color" onchange="updateDouble()"><option value="green">绿光</option><option value="red">红光</option><option value="blue">蓝光</option></select></label>
+  </div>
+  <table class="tb" style="margin-top:8px"><tr><th>Δx∝</th><th>规律</th></tr>
+    <tr><td>λ</td><td>λ越大Δx越大：红光Δx > 绿光Δx > 紫光Δx</td></tr>
+    <tr><td>L</td><td>L越大Δx越大（屏越远条纹越宽）</td></tr>
+    <tr><td>d</td><td>d越小Δx越大（缝越近条纹越宽）</td></tr>
+    <tr><td>n（介质）</td><td>装置浸入液体(n>1)，λ'=λ/n，Δx变小</td></tr>
+  </table>
+</div>
+<!-- 薄膜干涉 -->
+<div class="card">
+  <h3>🫧 薄膜干涉</h3>
+  <div class="fg">
+    <div class="fc hl"><div class="lb">光程差（垂直入射）</div><div class="fm">δ = 2n·d (+λ/2)</div><div class="ds">n:薄膜折射率 | d:膜厚 | 判断半波损失</div></div>
+    <div class="fc"><div class="lb">劈尖干涉条纹间距</div><div class="fm">Δx = λ/(2n·tanθ) ≈ λ/(2nθ)</div><div class="ds">相邻条纹对应厚度差=λ/(2n)</div></div>
+  </div>
+  <table class="tb"><tr><th>现象</th><th>原理</th></tr>
+    <tr><td>肥皂泡彩色</td><td>膜前后表面反射光干涉</td></tr>
+    <tr><td>牛顿环</td><td>球面-平面空气膜等厚干涉，内疏外密同心圆</td></tr>
+    <tr><td>增透膜</td><td>d=λ/(4n)，反射光相消</td></tr>
+    <tr><td>增反膜</td><td>膜厚使反射光加强</td></tr>
+  </table>
+  <div class="warn"><strong>⚠️ 半波损失：</strong>光从<b>光疏→光密</b>反射时，有λ/2附加光程差。折射无半波损失。</div>
+</div>
+</div>
+
+<!-- ============ SECTION 5: 衍射 ============ -->
+<div id="s5" class="sec"><div class="sec-t">
+  <div class="icon" style="background:linear-gradient(135deg,#4a148c,#6a1b9a)">⑤</div>
+  <h2>光的衍射 <span class="en">Diffraction</span></h2>
+</div>
+<div class="card">
+  <h3>🔲 单缝衍射 <span class="tag">★★★★</span></h3>
+  <div class="fg">
+    <div class="fc hl"><div class="lb">暗纹条件</div><div class="fm">a·sinθ = ±kλ (k=1,2,3,…)</div><div class="ds">a:缝宽 | 注意k从1开始！</div></div>
+    <div class="fc"><div class="lb">中央明纹角宽度</div><div class="fm">Δθ₀ = 2λ/a</div><div class="ds">第一暗纹衍射角的2倍</div></div>
+    <div class="fc"><div class="lb">中央明纹线宽度</div><div class="fm">Δx₀ = 2L·λ/a</div><div class="ds">其他明纹宽度=中央明纹一半</div></div>
+    <div class="fc"><div class="lb">其他明纹宽度</div><div class="fm">Δxₖ = Lλ/a</div><div class="ds">除中央外，各级明纹等宽</div></div>
+  </div>
+  <div class="anim-wrap"><canvas id="c-single" width="700" height="320"></canvas></div>
+  <p style="text-align:center;font-size:.82em;color:var(--ts);margin-top:4px;">🎬 单缝衍射模拟：中央明纹最宽最亮，两侧对称递减</p>
+  <div style="display:flex;gap:16px;flex-wrap:wrap;margin-top:6px;align-items:center;justify-content:center;font-size:.85em;">
+    <label>缝宽 a(mm): <input type="range" id="s-a" min="0.10" max="0.80" value="0.25" step="0.01" oninput="updateSingle()"><span id="s-a-v">0.25</span></label>
+    <label>λ(nm): <input type="range" id="s-lambda" min="400" max="750" value="550" step="10" oninput="updateSingle()"><span id="s-lambda-v">550nm</span></label>
+  </div>
+  <table class="tb" style="margin-top:8px"><tr><th>特征</th><th>规律</th></tr>
+    <tr><td>中央明纹</td><td>最宽最亮</td></tr>
+    <tr><td>衍射明显条件</td><td>a ∼ λ（缝宽与波长相近）</td></tr>
+    <tr><td>白光衍射</td><td>中央白色，两侧内紫外红</td></tr>
+  </table>
+</div>
+<div class="card">
+  <h3>📊 衍射光栅 <span class="tag">★★★</span></h3>
+  <div class="fg">
+    <div class="fc hl"><div class="lb">光栅方程（明纹）</div><div class="fm">(a+b)·sinθ = ±kλ (k=0,1,2,…)</div><div class="ds">d=a+b:光栅常数</div></div>
+    <div class="fc"><div class="lb">光栅常数</div><div class="fm">d = 1/N</div><div class="ds">N:每单位长度刻痕数</div></div>
+  </div>
+  <div class="cg">
+    <div class="cc l"><strong>光栅光谱特点</strong><ul style="margin-top:8px;padding-left:18px;line-height:2;"><li>明纹细而亮</li><li>不同λ分开成光谱</li><li>k越大色散越大</li><li>可能有缺级</li></ul></div>
+    <div class="cc r"><strong>双缝 vs 光栅</strong><ul style="margin-top:8px;padding-left:18px;line-height:2;"><li>双缝:条纹宽,亮度匀</li><li>光栅:条纹极细亮</li><li>光栅分辨率高</li><li>光谱分析用光栅</li></ul></div>
+  </div>
+</div>
+</div>
+
+<!-- ============ SECTION 6: 偏振 ============ -->
+<div id="s6" class="sec"><div class="sec-t">
+  <div class="icon" style="background:linear-gradient(135deg,#0d47a1,#1565c0)">⑥</div>
+  <h2>光的偏振 <span class="en">Polarization</span></h2>
+</div>
+<div class="card">
+  <h3>🔄 基本概念</h3>
+  <p>光波是<strong>横波</strong>。自然光各方向振动均匀；偏振光振动方向限定在某一平面。</p>
+  <table class="tb" style="margin-top:12px"><tr><th>类型</th><th>特点</th></tr>
+    <tr><td>自然光</td><td>各方向振动强度相同</td></tr>
+    <tr><td>线偏振光</td><td>振动方向沿一条直线</td></tr>
+    <tr><td>部分偏振光</td><td>各方向强度不同</td></tr>
+  </table>
+</div>
+<div class="card">
+  <h3>🧮 马吕斯定律 <span class="tag">定量计算</span></h3>
+  <div class="fg">
+    <div class="fc hl"><div class="lb">马吕斯定律</div><div class="fm">I = I₀·cos²α</div><div class="ds">I₀:入射偏振光强 | α:偏振片透振方向与入射振动方向夹角</div></div>
+  </div>
+  <table class="tb"><tr><th>α</th><th>0°</th><th>30°</th><th>45°</th><th>60°</th><th>90°</th></tr>
+    <tr><th>I/I₀</th><td>1</td><td>3/4</td><td>1/2</td><td>1/4</td><td>0(消光)</td></tr></table>
+  <div class="warn"><strong>⚠️ 自然光过第一片偏振片 → I₁=I₀/2；再过第二片（夹角α）→ I₂=I₁cos²α。</strong></div>
+</div>
+<div class="card">
+  <h3>🪟 布儒斯特定律</h3>
+  <div class="fg">
+    <div class="fc hl"><div class="lb">起偏角（布儒斯特角）</div><div class="fm">tan i₀ = n₂/n₁</div><div class="ds">反射光为完全偏振光</div></div>
+    <div class="fc"><div class="lb">推论</div><div class="fm">i₀ + r = 90°</div><div class="ds">反射光⟂折射光</div></div>
+  </div>
+</div>
+</div>
+
+<!-- ============ SECTION 7: 色散 ============ -->
+<div id="s7" class="sec"><div class="sec-t">
+  <div class="icon" style="background:linear-gradient(135deg,#bf360c,#e64a19)">⑦</div>
+  <h2>光的色散 <span class="en">Dispersion</span></h2>
+</div>
+<div class="card">
+  <h3>🌈 全参数对比：红光→紫光（同一介质中）</h3>
+  <table class="tb">
+    <tr><th></th><th style="background:#fce4ec">🔴红光</th><th style="background:#f3e5f5">🟣紫光</th><th>规律</th></tr>
+    <tr><td>频率 f</td><td>最小</td><td>最大</td><td>由光源决定，不变</td></tr>
+    <tr><td>真空波长 λ₀</td><td>最长(≈700nm)</td><td>最短(≈400nm)</td><td>λ₀ = c/f</td></tr>
+    <tr><td>折射率 n</td><td>最小</td><td>最大</td><td>f↑→n↑</td></tr>
+    <tr><td>介质中速度 v</td><td>最大</td><td>最小</td><td>v = c/n</td></tr>
+    <tr><td>介质中波长 λ'</td><td>最长</td><td>最短</td><td>λ' = λ₀/n</td></tr>
+    <tr><td>临界角 C</td><td>最大</td><td>最小</td><td>sinC = 1/n</td></tr>
+    <tr><td>Δx(干涉条纹)</td><td>最大(宽)</td><td>最小(窄)</td><td>Δx = Lλ/d</td></tr>
+    <tr><td>棱镜偏折角</td><td>最小</td><td>最大</td><td>紫光偏折最多</td></tr>
+    <tr><td>衍射现象</td><td>更明显</td><td>较不明显</td><td>λ大衍射明显</td></tr>
+  </table>
+  <div class="warn"><strong>⚠️ 易错：</strong>光进入介质，频率f不变！变的是v和λ。λ'=λ/n，n>1，所以λ'<λ。白光经棱镜后紫光偏折最大。</div>
+</div>
+</div>
+
+<!-- ============ SECTION 8: 激光 ============ -->
+<div id="s8" class="sec"><div class="sec-t">
+  <div class="icon" style="background:linear-gradient(135deg,#1b5e20,#2e7d32)">⑧</div>
+  <h2>激光 <span class="en">Laser</span></h2>
+</div>
+<div class="card">
+  <h3>⚡ 四大特点</h3>
+  <table class="tb"><tr><th>特点</th><th>含义</th><th>应用</th></tr>
+    <tr><td>方向性好</td><td>光束几乎平行</td><td>激光测距、制导</td></tr>
+    <tr><td>单色性好</td><td>频率几乎单一</td><td>全息照相、光通信</td></tr>
+    <tr><td>相干性好</td><td>相位高度一致</td><td>全息摄影、干涉仪</td></tr>
+    <tr><td>亮度极高</td><td>能量高度集中</td><td>激光切割、手术</td></tr>
+  </table>
+</div>
+</div>
+
+<!-- ============ SECTION 9: 变化规律总结 ============ -->
+<div id="s9" class="sec"><div class="sec-t">
+  <div class="icon" style="background:linear-gradient(135deg,#33691e,#558b2f)">⚖</div>
+  <h2>变化规律全总结 <span class="en">All Rules</span></h2>
+</div>
+
+<div class="card">
+  <h3>📋 装置变化 → 条纹变化（双缝干涉）</h3>
+  <table class="tb">
+    <tr><th>操作</th><th>物理量变化</th><th>条纹变化</th></tr>
+    <tr><td>增大L（屏移远）</td><td>L↑</td><td>Δx↑ 条纹变宽</td></tr>
+    <tr><td>减小d（缝靠近）</td><td>d↓</td><td>Δx↑ 条纹变宽</td></tr>
+    <tr><td>增大波长（换红光）</td><td>λ↑</td><td>Δx↑ 条纹变宽</td></tr>
+    <tr><td>减小波长（换紫光）</td><td>λ↓</td><td>Δx↓ 条纹变窄</td></tr>
+    <tr><td>装置浸入水中(n>1)</td><td>λ'=λ/n↓</td><td>Δx↓ 条纹变密</td></tr>
+    <tr><td>遮一缝加薄片(e,n)</td><td>δ=(n−1)e</td><td>条纹整体平移（向盖片一侧）</td></tr>
+    <tr><td>白光入射</td><td>—</td><td>中央白色，两侧彩色（内紫外红）</td></tr>
+  </table>
+</div>
+
+<div class="card">
+  <h3>📋 装置变化 → 衍射图样变化（单缝衍射）</h3>
+  <table class="tb">
+    <tr><th>操作</th><th>物理量变化</th><th>衍射图样变化</th></tr>
+    <tr><td>减小缝宽a</td><td>a↓</td><td>中央明纹变宽，衍射更明显</td></tr>
+    <tr><td>增大缝宽a</td><td>a↑</td><td>中央明纹变窄，趋向直线传播</td></tr>
+    <tr><td>增大波长λ</td><td>λ↑</td><td>中央明纹变宽</td></tr>
+    <tr><td>装置浸入水中</td><td>λ'=λ/n↓</td><td>中央明纹变窄</td></tr>
+  </table>
+</div>
+
+<div class="card">
+  <h3>📋 光从真空→介质（核心规律链）</h3>
+  <div class="fg">
+    <div class="fc hl"><div class="lb">频率</div><div class="fm">f 不变！</div><div class="ds">由光源决定，与介质无关</div></div>
+    <div class="fc"><div class="lb">波速</div><div class="fm">v = c/n ↓</div><div class="ds">n>1，v变小</div></div>
+    <div class="fc"><div class="lb">波长</div><div class="fm">λ' = λ₀/n ↓</div><div class="ds">这是高考高频考点！</div></div>
+    <div class="fc"><div class="lb">颜色</div><div class="fm">不变</div><div class="ds">颜色由f决定，f不变</div></div>
+  </div>
+  <div class="warn"><strong>⚠️ 最常考：</strong>装置浸入液体→λ变小→Δx变小→条纹变密。频率f不变！颜色不变！</div>
+</div>
+</div>
+
+<!-- ============ SECTION 10: 高频考点 ============ -->
+<div id="s10" class="sec"><div class="sec-t">
+  <div class="icon" style="background:linear-gradient(135deg,#b71c1c,#d32f2f);font-size:1.6em;">★</div>
+  <h2>高频考点速记 <span class="en">Key Points</span></h2>
+</div>
+
+<div class="kdt"><h4><span class="stars">★★★★★</span> 考点1：双缝干涉 Δx = Lλ/d 的应用</h4>
+  <ul style="padding-left:20px;line-height:2.2;">
+    <li>已知Δx、L、d → 求λ（测波长实验）</li>
+    <li>测n条条纹总宽→Δx = 总宽/(n−1)</li>
+    <li>装置浸入液体 → λ'=λ/n → Δx'=Δx/n</li>
+  </ul>
+</div>
+<div class="kdt"><h4><span class="stars">★★★★★</span> 考点2：光入介质后物理量变化</h4>
+  <ul style="padding-left:20px;line-height:2.2;">
+    <li>频率f不变（最重要！）</li>
+    <li>波速v=c/n变小，波长λ'=λ/n变小</li>
+    <li>Δx变小(干涉)/中央明纹变窄(衍射)</li>
+  </ul>
+</div>
+<div class="kdt"><h4><span class="stars">★★★★</span> 考点3：全反射临界角</h4>
+  <ul style="padding-left:20px;line-height:2.2;">
+    <li>sinC=1/n → n越大C越小</li>
+    <li>条件：光密→光疏 + θ₁≥C（缺一不可）</li>
+    <li>光纤：内芯n₁>外层n₂（光在内芯中全反射传播）</li>
+  </ul>
+</div>
+<div class="kdt"><h4><span class="stars">★★★★</span> 考点4：干涉 vs 衍射的k值</h4>
+  <ul style="padding-left:20px;line-height:2.2;">
+    <li>干涉明纹：k=0,1,2,…（有零级）</li>
+    <li>单缝衍射暗纹：k=1,2,3,…（k从1开始！）</li>
+    <li>光栅明纹：k=0,1,2,…</li>
+  </ul>
+</div>
+<div class="kdt"><h4><span class="stars">★★★★</span> 考点5：半波损失判断</h4>
+  <ul style="padding-left:20px;line-height:2.2;">
+    <li>只发生在反射，折射无半波损失</li>
+    <li>条件：光从光疏→光密界面反射</li>
+    <li>判断薄膜干涉：前后表面共几处半波损失</li>
+  </ul>
+</div>
+<div class="kdt"><h4><span class="stars">★★★</span> 考点6：偏振定量计算</h4>
+  <ul style="padding-left:20px;line-height:2.2;">
+    <li>自然光→偏振片→ I₁=I₀/2</li>
+    <li>偏振光→偏振片→ I=I₀cos²α</li>
+    <li>两偏振片夹角变化→光强周期性变化</li>
+  </ul>
+</div>
+</div>
+
+<!-- ============ SECTION 11: 高考真题 ============ -->
+<div id="s11" class="sec"><div class="sec-t">
+  <div class="icon" style="background:linear-gradient(135deg,#c62828,#e53935);font-size:1.4em;">📝</div>
+  <h2>高考真题精选 <span class="en">Gaokao Problems</span></h2>
+</div>
+
+<!-- 真题1 -->
+<div class="exam">
+  <h4>【全国卷·经典】双缝干涉测波长</h4>
+  <p>在杨氏双缝干涉实验中，用波长λ=600nm的单色光照射，双缝间距d=0.20mm，缝到屏距离L=1.0m。求：<br>
+  (1) 相邻明纹间距Δx；<br>
+  (2) 若将整个装置浸入水中(n=1.33)，Δx变为多少？</p>
+  <details class="ans"><summary>点击查看答案</summary>
+    <p><b>(1)</b> Δx = Lλ/d = 1.0×600×10⁻⁹/(0.20×10⁻³) = <b>3.0×10⁻³m = 3.0mm</b></p>
+    <p><b>(2)</b> 水中λ' = λ/n = 600/1.33 ≈ 451nm<br>
+    Δx' = Lλ'/d = 1.0×451×10⁻⁹/(0.20×10⁻³) = <b>2.26mm</b><br>
+    或用比例：Δx' = Δx/n = 3.0/1.33 ≈ <b>2.26mm</b><br>
+    <b>结论：浸入水中条纹变密。</b></p>
+  </details>
+</div>
+
+<!-- 真题2 -->
+<div class="exam">
+  <h4>【全国卷·改编】折射率与全反射</h4>
+  <p>一束光从某介质射向空气，已知该介质对红光的折射率n₁=1.50，对紫光的折射率n₂=1.55。求：<br>
+  (1) 红光和紫光在该介质中发生全反射的临界角各为多少？<br>
+  (2) 哪种光更容易发生全反射？</p>
+  <details class="ans"><summary>点击查看答案</summary>
+    <p><b>(1)</b> sinC=1/n<br>
+    红光：sinC₁=1/1.50=0.667，C₁≈<b>41.8°</b><br>
+    紫光：sinC₂=1/1.55=0.645，C₂≈<b>40.2°</b></p>
+    <p><b>(2)</b> 紫光n更大→C更小→更容易全反射<br>
+    <b>规律：n越大→C越小→越容易全反射。</b></p>
+  </details>
+</div>
+
+<!-- 真题3 -->
+<div class="exam">
+  <h4>【经典题型】薄膜干涉——增透膜</h4>
+  <p>在相机镜头表面镀一层MgF₂薄膜(n₂=1.38)，玻璃折射率n₃=1.50，入射光λ=550nm（真空中），垂直入射。求使反射光干涉相消的最小膜厚。</p>
+  <details class="ans"><summary>点击查看答案</summary>
+    <p>分析半波损失：光从空气(n₁=1)→MgF₂(n₂=1.38)，反射有λ/2损失；从MgF₂→玻璃(n₃=1.50)，反射有λ/2损失。两次反射均有半波损失→等效无额外附加。</p>
+    <p>相消条件：2n₂d = (2k+1)λ/2（k=0,1,2,…）<br>
+    最小厚度(k=0)：2n₂d = λ/2 → d = λ/(4n₂) = 550/(4×1.38) ≈ <b>100nm</b></p>
+    <p><b>记忆：增透膜最小厚度 d=λ/(4n)。</b></p>
+  </details>
+</div>
+
+<!-- 真题4 -->
+<div class="exam">
+  <h4>【新课标】偏振光计算</h4>
+  <p>一束自然光通过两个偏振片P₁和P₂，P₁和P₂的透振方向夹角为60°。已知入射自然光强度为I₀，求透射光强度。</p>
+  <details class="ans"><summary>点击查看答案</summary>
+    <p>自然光过P₁：I₁ = I₀/2<br>
+    再过P₂（夹角60°）：I₂ = I₁cos²60° = (I₀/2)×(1/2)² = I₀/2×1/4 = <b>I₀/8</b></p>
+    <p><b>两步走：自然光先÷2，再用马吕斯定律。</b></p>
+  </details>
+</div>
+
+<!-- 真题5 -->
+<div class="exam">
+  <h4>【真题改编】单缝衍射</h4>
+  <p>用波长λ=500nm的绿光照射单缝，缝到屏距离L=1.0m，测得中央明纹宽度为4.0mm。求：<br>
+  (1) 单缝宽度a；<br>
+  (2) 若改用λ=700nm的红光，中央明纹宽度变为多少？</p>
+  <details class="ans"><summary>点击查看答案</summary>
+    <p><b>(1)</b> 中央明纹宽度Δx₀=2Lλ/a → a=2Lλ/Δx₀<br>
+    a=2×1.0×500×10⁻⁹/(4.0×10⁻³)=<b>2.5×10⁻⁴m=0.25mm</b></p>
+    <p><b>(2)</b> Δx₀∝λ → Δx₀'=Δx₀×700/500=4.0×1.4=<b>5.6mm</b><br>
+    <b>规律：λ越大，中央明纹越宽。</b></p>
+  </details>
+</div>
+
+<!-- 真题6 -->
+<div class="exam">
+  <h4>【综合】双缝干涉+遮缝加薄片</h4>
+  <p>双缝干涉实验中，λ=600nm，d=0.20mm，L=1.0m。在S₁缝前加一厚度e=0.010mm、折射率n=1.5的透明薄片。求中央明纹移动的距离和方向。</p>
+  <details class="ans"><summary>点击查看答案</summary>
+    <p>S₁光路附加光程差：δ=(n−1)e=(1.5−1)×0.010mm=<b>5.0×10⁻⁶m</b><br>
+    原中央明纹处光程差为0，现在S₁路多走(n−1)e→中央明纹应向S₁一侧移动。</p>
+    <p>设移动Δx级条纹：(n−1)e = kλ → k=(n−1)e/λ=5×10⁻⁶/6×10⁻⁷≈<b>8.3级</b><br>
+    移动距离 = k·Δx = k·(Lλ/d) = 8.3×3.0mm ≈ <b>25mm</b><br>
+    <b>方向：向盖薄片(S₁)的一侧移动。</b></p>
+  </details>
+</div>
+</div>
+
+<!-- ============ 公式总表 ============ -->
+<div id="formula" class="sec"><div class="sec-t">
+  <div class="icon" style="background:linear-gradient(135deg,#b71c1c,#d32f2f);font-size:1.4em;">Σ</div>
+  <h2>公式总表 <span class="en">All Formulas</span></h2>
+</div>
+<div class="card" style="border-left-color:#d32f2f;">
+  <table class="tb">
+    <tr><th>类别</th><th>公式</th><th>关键说明</th></tr>
+    <tr><td>折射定律</td><td><b>n₁sinθ₁=n₂sinθ₂</b></td><td>Snell定律</td></tr>
+    <tr><td>绝对折射率</td><td><b>n=c/v</b></td><td>n>1</td></tr>
+    <tr><td>相对折射率</td><td><b>n₂₁=n₂/n₁=v₁/v₂</b></td><td>注意下标</td></tr>
+    <tr><td>临界角</td><td><b>sinC=1/n</b></td><td>光密→光疏</td></tr>
+    <tr><td>介质中波长</td><td><b>λ'=λ/n</b></td><td>★ 高频！f不变</td></tr>
+    <tr><td>介质中光速</td><td><b>v=c/n=λ'f</b></td><td>f不变</td></tr>
+    <tr><td>光程</td><td><b>Δ=nL</b></td><td>光在介质中等效路程</td></tr>
+    <tr><td>双缝Δx</td><td><b>Δx=Lλ/d</b></td><td>★ 核心公式</td></tr>
+    <tr><td>双缝明纹</td><td><b>x=±kLλ/d</b> (k=0,1,2,…)</td><td>k从0开始</td></tr>
+    <tr><td>双缝暗纹</td><td><b>x=±(2k−1)Lλ/(2d)</b> (k=1,2,…)</td><td>k从1开始</td></tr>
+    <tr><td>干涉加强</td><td><b>δ=±kλ</b> (k=0,1,2,…)</td><td>整数倍波长</td></tr>
+    <tr><td>干涉减弱</td><td><b>δ=±(2k+1)λ/2</b> (k=0,1,2,…)</td><td>半波长奇数倍</td></tr>
+    <tr><td>加薄片附加光程差</td><td><b>δ=(n−1)e</b></td><td>★ e:厚度,n:折射率</td></tr>
+    <tr><td>薄膜光程差</td><td><b>δ=2nd</b>(+λ/2判断)</td><td>判断半波损失</td></tr>
+    <tr><td>增透膜最小厚度</td><td><b>d=λ/(4n)</b></td><td>反射光相消</td></tr>
+    <tr><td>单缝暗纹</td><td><b>a·sinθ=±kλ</b> (k=1,2,3,…)</td><td>★ k从1开始！</td></tr>
+    <tr><td>中央明纹宽度</td><td><b>Δx₀=2Lλ/a</b></td><td>最宽最亮</td></tr>
+    <tr><td>光栅方程</td><td><b>(a+b)sinθ=±kλ</b> (k=0,1,…)</td><td>d=a+b光栅常数</td></tr>
+    <tr><td>光栅常数</td><td><b>d=1/N</b></td><td>N:条/m或条/mm</td></tr>
+    <tr><td>马吕斯定律</td><td><b>I=I₀cos²α</b></td><td>偏振光过偏振片</td></tr>
+    <tr><td>布儒斯特定律</td><td><b>tan i₀=n₂/n₁</b></td><td>起偏角</td></tr>
+    <tr><td>自然光过偏振片</td><td><b>I=I₀/2</b></td><td>第一步先÷2</td></tr>
+    <tr><td>c=fλ</td><td><b>c=λ₀f</b>(真空)；<b>v=λf</b>(介质)</td><td>f不变是关键</td></tr>
+  </table>
+</div>
+</div>
+
+<div class="sum-strip">
+  <h3>📋 最终速查</h3>
+  <div class="cols">
+    <div class="col"><h4>🔴红光→🟣紫光</h4><ul><li>f:小→大</li><li>λ:长→短</li><li>n:小→大</li><li>v:大→小</li><li>C:大→小</li><li>Δx:大→小</li></ul></div>
+    <div class="col"><h4>📏Δx影响因子</h4><ul><li>∝L(屏远→宽)</li><li>∝λ(波长长→宽)</li><li>∝1/d(缝近→宽)</li><li>∝1/n(入水→窄)</li></ul></div>
+    <div class="col"><h4>⚠️易错辨析</h4><ul><li>f只由光源决定</li><li>入介质:v↓λ↓f不变</li><li>双缝明纹k从0始</li><li>单缝暗纹k从1始</li><li>半波损失只在反射</li></ul></div>
+    <div class="col"><h4>📝实验测量λ</h4><ul><li>λ=d·Δx/L</li><li>测n条总宽</li><li>Δx=总宽/(n−1)</li><li>逐差法减小误差</li></ul></div>
+  </div>
+</div>
+
+<div class="footer"><p>📖 人教版 · 选择性必修一 · 第四章「光」· 知识点归纳 + 动画 + 高考真题</p></div>
+
+<!-- ============ CANVAS ANIMATIONS ============ -->
+<script>
+// ===== 1. 折射/全反射动画 =====
+(function(){
+  const c=document.getElementById('c-refract');
+  if(!c)return;
+  const ctx=c.getContext('2d');
+  const W=560,H=340;
+  const cx=W/2,cy=H/2;
+  let angle=-25; // degrees, negative = above normal
+  const n1=1.0,n2=1.5;
+
+  function draw(){
+    ctx.clearRect(0,0,W,H);
+    // Background
+    ctx.fillStyle='#0a0a1a';ctx.fillRect(0,0,W,H);
+    // Interface
+    ctx.strokeStyle='#555';ctx.lineWidth=2;
+    ctx.beginPath();ctx.moveTo(0,cy);ctx.lineTo(W,cy);ctx.stroke();
+    // Labels
+    ctx.fillStyle='#aaa';ctx.font='13px Microsoft YaHei';
+    ctx.fillText('空气 n₁='+n1.toFixed(1),20,cy-20);
+    ctx.fillText('玻璃 n₂='+n2.toFixed(1),20,cy+30);
+    // Normal
+    ctx.strokeStyle='#444';ctx.setLineDash([6,4]);
+    ctx.beginPath();ctx.moveTo(cx,40);ctx.lineTo(cx,H-40);ctx.stroke();
+    ctx.setLineDash([]);
+    // Incident ray direction: (sin(rad), cos(rad)) pointing DOWN
+    // Source is opposite direction from hit point
+    const rad=angle*Math.PI/180;
+    const ix=cx-120*Math.sin(rad),iy=cy-120*Math.cos(rad);
+    ctx.strokeStyle='#ffeb3b';ctx.lineWidth=2.5;
+    ctx.beginPath();ctx.moveTo(ix,iy);ctx.lineTo(cx,cy);ctx.stroke();
+    // Reflected ray: angle=rad, direction (sin(rad), -cos(rad)) pointing UP
+    ctx.strokeStyle='rgba(255,235,59,0.3)';ctx.lineWidth=1.5;
+    ctx.beginPath();ctx.moveTo(cx,cy);ctx.lineTo(cx+120*Math.sin(rad),cy-120*Math.cos(rad));ctx.stroke();
+    // Refracted ray: Snell's law, direction (sin(rAngle), cos(rAngle)) pointing DOWN
+    const sinR=Math.sin(rad)*n1/n2;
+    let rAngle;
+    if(Math.abs(sinR)>=1){
+      // TIR (shouldn't happen going air->glass, but keep for completeness)
+      ctx.strokeStyle='#ff5252';ctx.lineWidth=3;
+      ctx.beginPath();ctx.moveTo(cx,cy);ctx.lineTo(cx+150*Math.sin(rad),cy-150*Math.cos(rad));ctx.stroke();
+      ctx.fillStyle='#ff5252';ctx.font='bold 16px Microsoft YaHei';
+      ctx.fillText('TIR?',cx+80,cy+50);
+      rAngle=null;
+    }else{
+      rAngle=Math.asin(sinR);
+      const rx=cx+120*Math.sin(rAngle),ry=cy+120*Math.cos(rAngle);
+      ctx.strokeStyle='#4fc3f7';ctx.lineWidth=2.5;
+      ctx.beginPath();ctx.moveTo(cx,cy);ctx.lineTo(rx,ry);ctx.stroke();
+      ctx.fillStyle='#aaa';ctx.font='12px Microsoft YaHei';
+      const iDeg=Math.abs(angle).toFixed(1);
+      const rDeg=Math.abs(rAngle*180/Math.PI).toFixed(1);
+      ctx.fillText('入射角='+iDeg+'°',cx+60,cy-60);
+      ctx.fillText('折射角='+rDeg+'°',cx+80,cy+50);
+    }
+    // Point
+    ctx.fillStyle='#fff';ctx.beginPath();ctx.arc(cx,cy,6,0,Math.PI*2);ctx.fill();
+    // Arcs for angles (draw from normal)
+    ctx.strokeStyle='rgba(255,255,255,0.5)';ctx.lineWidth=1;
+    // incident angle arc (above interface, from normal to incident ray)
+    ctx.beginPath();ctx.arc(cx,cy,30,-Math.PI/2,-Math.PI/2+rad);ctx.stroke();
+    if(rAngle!==null){
+      // refracted angle arc (below interface, from normal to refracted ray)
+      ctx.beginPath();ctx.arc(cx,cy,35,Math.PI/2,Math.PI/2-rAngle,true);ctx.stroke();
+    }
+  }
+
+  c.addEventListener('mousemove',function(e){
+    const rect=c.getBoundingClientRect();
+    const mx=e.clientX-rect.left,my=e.clientY-rect.top;
+    const dx=mx-cx,dy=cy-my;
+    angle=-Math.atan2(dx,dy)*180/Math.PI;
+    if(angle<-85)angle=-85;if(angle>85)angle=85;
+    draw();
+  });
+  c.addEventListener('touchmove',function(e){
+    e.preventDefault();
+    const rect=c.getBoundingClientRect();
+    const mx=e.touches[0].clientX-rect.left,my=e.touches[0].clientY-rect.top;
+    const dx=mx-cx,dy=cy-my;
+    angle=-Math.atan2(dx,dy)*180/Math.PI;
+    if(angle<-85)angle=-85;if(angle>85)angle=85;
+    draw();
+  });
+  draw();
+})();
+
+// ===== 2. 全反射专用动画 =====
+(function(){
+  const c=document.getElementById('c-tir');
+  if(!c)return;
+  const ctx=c.getContext('2d');
+  const W=560,H=300;
+  const cx=W/2,cy=H/2+40;
+  let angle=20;
+  const n=1.5, C=Math.asin(1/n)*180/Math.PI; // ~41.8
+
+  function draw(){
+    ctx.clearRect(0,0,W,H);
+    ctx.fillStyle='#0a0a1a';ctx.fillRect(0,0,W,H);
+    // Glass region tint
+    ctx.fillStyle='rgba(63,81,181,0.12)';ctx.fillRect(0,cy,W,H-cy);
+    // Interface
+    ctx.strokeStyle='#666';ctx.lineWidth=2;
+    ctx.beginPath();ctx.moveTo(0,cy);ctx.lineTo(W,cy);ctx.stroke();
+    ctx.fillStyle='#ccc';ctx.font='14px Microsoft YaHei';
+    ctx.fillText('玻璃  n='+n.toFixed(1),20,cy+25);
+    ctx.fillText('空气  n=1',20,cy-15);
+    ctx.fillText('临界角 C≈'+C.toFixed(1)+'°',W-160,cy+25);
+    // Normal dashed
+    ctx.strokeStyle='#555';ctx.setLineDash([6,4]);
+    ctx.beginPath();ctx.moveTo(cx,15);ctx.lineTo(cx,H-15);ctx.stroke();
+    ctx.setLineDash([]);
+    ctx.fillStyle='#999';ctx.font='11px Microsoft YaHei';ctx.fillText('法线',cx+4,20);
+
+    const rad=angle*Math.PI/180;
+    // Incident ray from below (glass), direction: (sin(rad), -cos(rad)) → UP
+    const ix=cx-130*Math.sin(rad), iy=cy+130*Math.cos(rad);
+    ctx.strokeStyle='#ffeb3b';ctx.lineWidth=2.8;
+    ctx.beginPath();ctx.moveTo(ix,iy);ctx.lineTo(cx,cy);ctx.stroke();
+    // Reflected ray: back into glass, direction (sin(rad), cos(rad)) → DOWN
+    ctx.strokeStyle='rgba(255,235,59,0.45)';ctx.lineWidth=1.5;
+    ctx.beginPath();ctx.moveTo(cx,cy);ctx.lineTo(cx+130*Math.sin(rad),cy+130*Math.cos(rad));ctx.stroke();
+
+    const sinR=Math.sin(rad)*n;
+    if(sinR>=1){
+      // TIR
+      ctx.strokeStyle='#ff5252';ctx.lineWidth=3.5;
+      ctx.beginPath();ctx.moveTo(cx,cy);ctx.lineTo(cx+150*Math.sin(rad),cy+150*Math.cos(rad));ctx.stroke();
+      ctx.fillStyle='#ff5252';ctx.font='bold 16px Microsoft YaHei';
+      ctx.fillText('全反射!  θ='+angle.toFixed(1)+'° > C',cx+35,cy-70);
+      ctx.fillText('折射光消失',cx+35,cy-50);
+    }else{
+      const rAngle=Math.asin(sinR);
+      const rDeg=rAngle*180/Math.PI;
+      // Refracted into air: direction (sin(rAngle), -cos(rAngle)) → UP, angle > incident
+      const rx=cx+150*Math.sin(rAngle), ry=cy-150*Math.cos(rAngle);
+      ctx.strokeStyle='#4fc3f7';ctx.lineWidth=2.8;
+      ctx.beginPath();ctx.moveTo(cx,cy);ctx.lineTo(rx,ry);ctx.stroke();
+      // Labels: show θ₁ < θ₂
+      ctx.fillStyle='#ffeb3b';ctx.font='bold 14px Microsoft YaHei';
+      ctx.fillText('θ₁='+angle.toFixed(1)+'°',cx-170,cy+35);
+      ctx.fillStyle='#4fc3f7';ctx.font='bold 14px Microsoft YaHei';
+      ctx.fillText('θ₂='+rDeg.toFixed(1)+'°',cx+80,cy-55);
+      ctx.fillStyle='#ff9800';ctx.font='bold 13px Microsoft YaHei';
+      ctx.fillText('θ₂ > θ₁ (远离法线)',cx+60,cy-75);
+    }
+    // Hit point
+    ctx.fillStyle='#fff';ctx.beginPath();ctx.arc(cx,cy,6,0,Math.PI*2);ctx.fill();
+    // Angle arcs
+    ctx.strokeStyle='rgba(255,255,255,0.5)';ctx.lineWidth=1.5;
+    // Incident angle arc (below, from upward normal)
+    ctx.beginPath();ctx.arc(cx,cy,28,-Math.PI/2+rad,-Math.PI/2,true);ctx.stroke();
+    if(sinR<1){
+      const rAngle=Math.asin(sinR);
+      // Refracted angle arc (above, from upward normal) -- larger
+      ctx.beginPath();ctx.arc(cx,cy,38,-Math.PI/2,-Math.PI/2+rAngle);ctx.stroke();
+    }
+  }
+
+  function tirMouse(e){
+    const rect=c.getBoundingClientRect();
+    const mx=e.clientX-rect.left, my=e.clientY-rect.top;
+    const dx=mx-cx, dy=my-cy;
+    let a=Math.atan2(Math.abs(dx),Math.max(dy,1))*180/Math.PI;
+    if(a<0)a=0;if(a>85)a=85;
+    angle=a;
+    draw();
+  }
+  c.addEventListener('mousemove',tirMouse);
+  c.addEventListener('touchmove',function(e){e.preventDefault();const r=c.getBoundingClientRect();const mx=e.touches[0].clientX-r.left,my=e.touches[0].clientY-r.top;const dx=mx-cx,dy=my-cy;let a=Math.atan2(Math.abs(dx),Math.max(dy,1))*180/Math.PI;if(a<0)a=0;if(a>85)a=85;angle=a;draw();},{passive:false});
+  draw();
+})();
+
+// ===== 3. 双缝干涉动画（课本风格） =====
+(function(){
+  const c=document.getElementById('c-double');
+  if(!c)return;
+  const ctx=c.getContext('2d');
+  const W=700,H=360;
+  let lambda=550, d=0.30; // d in mm
+  const L=800; // mm, screen distance
+
+  function draw(){
+    ctx.clearRect(0,0,W,H);
+    // Textbook white background
+    ctx.fillStyle='#fafafa';ctx.fillRect(0,0,W,H);
+
+    const slx=150, scx=580; // slit x, screen x
+    const sy=H/2;
+    const graphX=scx, graphW=100;
+    const lamNm=lambda, lamM=lambda*1e-9;
+    const dM=d*1e-3;
+    const dxSim=L*lamM/dM*1e3; // mm on screen (real)
+    // Adaptive scale to show ~3-4 fringes clearly in available height
+    const scale=Math.max(8, Math.min(50, 30/d+lamNm/80));
+
+    // Title
+    ctx.fillStyle='#333';ctx.font='bold 14px Microsoft YaHei';
+    ctx.fillText('杨氏双缝干涉',slx-20,28);
+
+    // Source
+    ctx.fillStyle='#fdd835';ctx.beginPath();ctx.arc(50,sy,10,0,Math.PI*2);ctx.fill();
+    ctx.fillStyle='#555';ctx.font='11px Microsoft YaHei';ctx.fillText('光源',30,sy+22);
+
+    // Rays to slits
+    const slitSep=Math.max(5, d*40);
+    const s1y=sy-slitSep/2, s2y=sy+slitSep/2;
+    ctx.strokeStyle='rgba(0,0,0,0.12)';ctx.lineWidth=1;
+    ctx.beginPath();ctx.moveTo(60,sy);ctx.lineTo(slx,s1y);ctx.stroke();
+    ctx.beginPath();ctx.moveTo(60,sy);ctx.lineTo(slx,s2y);ctx.stroke();
+
+    // Barrier
+    ctx.fillStyle='#37474f';ctx.fillRect(slx-4,40,8,H-80);
+    // Slits
+    ctx.fillStyle='#fff';ctx.fillRect(slx-2,s1y-10,4,20);
+    ctx.fillRect(slx-2,s2y-10,4,20);
+    ctx.strokeStyle='#fdd835';ctx.lineWidth=1;
+    ctx.strokeRect(slx-2,s1y-10,4,20);
+    ctx.strokeRect(slx-2,s2y-10,4,20);
+
+    // Labels
+    ctx.fillStyle='#555';ctx.font='11px Microsoft YaHei';
+    ctx.fillText('双缝',slx-8,H-10);
+    ctx.fillText('d='+d.toFixed(2)+'mm',slx-10,slitSep>60?s1y-16:s1y-20);
+    ctx.fillText('屏',scx+graphW/2-6,H-10);
+    ctx.fillText('L='+L+'mm',(slx+scx)/2-20,H-10);
+    ctx.fillText('λ='+lamNm+'nm',50,50);
+
+    // Screen
+    ctx.strokeStyle='#78909c';ctx.lineWidth=2;
+    ctx.beginPath();ctx.moveTo(scx,30);ctx.lineTo(scx,H-30);ctx.stroke();
+
+    // Intensity graph
+    const nFringes=12;
+    for(let i=0;i<=nFringes*2;i++){
+      const k=i-nFringes;
+      const yC=sy-k*dxSim*scale;
+      if(yC<35||yC>H-35)continue;
+
+      // Bright fringe center
+      const brightI=0.95;
+      const halfW=dxSim*scale*0.35;
+      // Draw fringe bar
+      const grad=ctx.createLinearGradient(graphX,yC-halfW,graphX+graphW,yC-halfW);
+      const cHue=lamNm<470?240:lamNm<530?200:lamNm<580?140:lamNm<630?40:0;
+      const cSat=lamNm<470?'80%':lamNm<530?'70%':lamNm<580?'80%':lamNm<630?'90%':'85%';
+      const cLit=lamNm<470?'55%':lamNm<530?'48%':lamNm<580?'50%':lamNm<630?'52%':'50%';
+      grad.addColorStop(0,`hsla(${cHue},${cSat},${cLit},0)`);
+      grad.addColorStop(0.45,`hsla(${cHue},${cSat},${cLit},${brightI})`);
+      grad.addColorStop(0.5,`hsla(${cHue},${cSat},${cLit},${brightI})`);
+      grad.addColorStop(0.55,`hsla(${cHue},${cSat},${cLit},0)`);
+      ctx.fillStyle=grad;
+      ctx.fillRect(graphX-2,yC-halfW*2.5,graphW+4,halfW*5);
+    }
+
+    // k labels
+    ctx.fillStyle='#333';ctx.font='bold 11px Microsoft YaHei';
+    for(let k=-4;k<=4;k++){
+      const yC=sy-k*dxSim*scale;
+      if(yC>35&&yC<H-35){
+        const label=k===0?'0(中央明纹)':(k>0?'+'+k:''+k);
+        ctx.fillText(label,graphX+2,yC+4);
+      }
+    }
+
+    // Δx marker
+    const dx0=dxSim*scale;
+    if(dx0>15){
+      ctx.strokeStyle='#e53935';ctx.lineWidth=1;
+      ctx.setLineDash([3,3]);
+      const y0=sy, y1=sy-dx0;
+      ctx.beginPath();ctx.moveTo(graphX+graphW+5,y0);ctx.lineTo(graphX+graphW+25,y0);ctx.stroke();
+      ctx.beginPath();ctx.moveTo(graphX+graphW+5,y1);ctx.lineTo(graphX+graphW+25,y1);ctx.stroke();
+      ctx.beginPath();ctx.moveTo(graphX+graphW+15,y0);ctx.lineTo(graphX+graphW+15,y1);ctx.stroke();
+      ctx.fillStyle='#e53935';ctx.font='bold 11px Microsoft YaHei';
+      ctx.fillText('Δx='+dxSim.toFixed(1)+'mm',graphX+graphW+18,(y0+y1)/2+4);
+      ctx.setLineDash([]);
+    }
+
+    // Formula display
+    ctx.fillStyle='#1a237e';ctx.font='bold 14px Microsoft YaHei';
+    ctx.fillText('Δx = Lλ/d = '+dxSim.toFixed(2)+'mm',slx+20,55);
+  }
+
+  draw();
+  window.updateDouble=function(){
+    lambda=parseInt(document.getElementById('d-lambda').value);
+    d=parseFloat(document.getElementById('d-d').value);
+    const col=document.getElementById('d-color').value;
+    document.getElementById('d-lambda-v').textContent=lambda+'nm';
+    document.getElementById('d-d-v').textContent=d.toFixed(1);
+    if(col==='red')lambda=650;
+    else if(col==='blue')lambda=450;
+    else lambda=parseInt(document.getElementById('d-lambda').value);
+    document.getElementById('d-lambda').value=lambda;
+    document.getElementById('d-lambda-v').textContent=lambda+'nm';
+    draw();
+  };
+})();
+
+// ===== 4. 单缝衍射动画（课本风格） =====
+(function(){
+  const c=document.getElementById('c-single');
+  if(!c)return;
+  const ctx=c.getContext('2d');
+  const W=700,H=340;
+  let a=0.25, lambda=550; // a in mm, lambda in nm
+
+  function draw(){
+    ctx.clearRect(0,0,W,H);
+    ctx.fillStyle='#fafafa';ctx.fillRect(0,0,W,H);
+
+    const slx=150, scx=580, sy=H/2;
+    const lamNm=lambda, lamM=lambda*1e-9;
+    const aM=a*1e-3;
+    const L=1.0; // m
+    // Central max half-width (on screen): L*lambda/a
+    const centralHalf=L*lamM/aM*1e3/2; // mm, half of central
+    const scale=Math.max(4, 18-a*30+lamNm/50);
+
+    // Title
+    ctx.fillStyle='#333';ctx.font='bold 14px Microsoft YaHei';
+    ctx.fillText('单缝衍射',slx-20,28);
+
+    // Source
+    ctx.fillStyle='#fdd835';ctx.beginPath();ctx.arc(50,sy,10,0,Math.PI*2);ctx.fill();
+    ctx.fillStyle='#555';ctx.font='11px Microsoft YaHei';ctx.fillText('光源',30,sy+22);
+    // Ray
+    ctx.strokeStyle='rgba(0,0,0,0.1)';ctx.lineWidth=1;
+    ctx.beginPath();ctx.moveTo(60,sy);ctx.lineTo(slx,sy);ctx.stroke();
+
+    // Barrier with slit
+    ctx.fillStyle='#37474f';ctx.fillRect(slx-4,30,8,H-60);
+    const slitH=Math.max(4, a*80);
+    ctx.fillStyle='#fff';ctx.fillRect(slx-2,sy-slitH/2,4,slitH);
+    ctx.strokeStyle='#fdd835';ctx.lineWidth=1;
+    ctx.strokeRect(slx-2,sy-slitH/2,4,slitH);
+
+    ctx.fillStyle='#555';ctx.font='11px Microsoft YaHei';
+    ctx.fillText('单缝 a='+a.toFixed(2)+'mm',slx-15,sy-slitH/2-6);
+    ctx.fillText('屏',scx+45,H-10);
+    ctx.fillText('L='+L.toFixed(1)+'m',(slx+scx)/2-20,H-10);
+    ctx.fillText('λ='+lamNm+'nm',50,50);
+
+    // Screen
+    ctx.strokeStyle='#78909c';ctx.lineWidth=2;
+    ctx.beginPath();ctx.moveTo(scx,25);ctx.lineTo(scx,H-25);ctx.stroke();
+
+    // Diffraction pattern: I/I0 = [sin(beta)/beta]^2
+    const graphX=scx, graphW=100;
+    for(let y=0;y<H-50;y++){
+      const y0=y+25;
+      const dy=y-(H-50)/2;
+      const sinTheta=Math.abs(dy)/(scx-slx);
+      const beta=Math.PI*aM*sinTheta/lamM;
+      let I;
+      if(Math.abs(beta)<1e-4)I=1;
+      else I=Math.sin(beta)*Math.sin(beta)/(beta*beta);
+      const alpha=0.04+I*0.96;
+
+      // Fade color from bright center
+      const h=lamNm<470?240:lamNm<530?200:lamNm<580?140:lamNm<630?40:0;
+      ctx.fillStyle=`hsla(${h},70%,48%,${alpha})`;
+      ctx.fillRect(graphX,y0,graphW,1.5);
+    }
+
+    // Dark fringe markers (minima): a*sinθ = kλ, k=1,2,3,...
+    ctx.fillStyle='#333';ctx.font='bold 10px Microsoft YaHei';
+    for(let k=1;k<=4;k++){
+      const sinTh=k*lamM/aM;
+      if(sinTh>=1)break;
+      const dk=L*sinTh*1e3/2*scale; // half because scale
+      // Actually, use the actual screen distance
+      const dkY=sinTh*L*1e3*scale;
+      // Dark fringe at y = sy ± dkY
+      const yAbove=sy-dkY;
+      const yBelow=sy+dkY;
+      if(yAbove>35&&yAbove<H-35){
+        ctx.strokeStyle='rgba(0,0,0,0.25)';ctx.lineWidth=0.8;
+        ctx.setLineDash([2,4]);
+        ctx.beginPath();ctx.moveTo(graphX,yAbove);ctx.lineTo(graphX+graphW,yAbove);ctx.stroke();
+        ctx.setLineDash([]);
+        ctx.fillText('暗k='+k,graphX+2,yAbove-2);
+      }
+      if(yBelow>35&&yBelow<H-35&&yBelow!==yAbove){
+        ctx.strokeStyle='rgba(0,0,0,0.25)';ctx.lineWidth=0.8;
+        ctx.setLineDash([2,4]);
+        ctx.beginPath();ctx.moveTo(graphX,yBelow);ctx.lineTo(graphX+graphW,yBelow);ctx.stroke();
+        ctx.setLineDash([]);
+        ctx.fillText('暗k='+k,graphX+2,yBelow+12);
+      }
+    }
+
+    // Central bright width marker
+    const cHalf=centralHalf*scale*2; // Adjust for screen representation
+    // Actually let me use the screen positions directly
+    const sinTh1=1*lamM/aM;
+    const firstDarkDist=sinTh1*L*1e3*scale;
+    ctx.fillStyle='#1565c0';ctx.font='bold 11px Microsoft YaHei';
+    const cLabelY=sy;
+    ctx.fillText('中央明纹(最宽最亮)',graphX+5,cLabelY);
+
+    // Width indicators
+    if(firstDarkDist>10){
+      const yTop=sy-firstDarkDist, yBot=sy+firstDarkDist;
+      ctx.strokeStyle='#1565c0';ctx.lineWidth=1;
+      ctx.beginPath();ctx.moveTo(graphX+graphW+5,yTop);ctx.lineTo(graphX+graphW+25,yTop);ctx.stroke();
+      ctx.beginPath();ctx.moveTo(graphX+graphW+5,yBot);ctx.lineTo(graphX+graphW+25,yBot);ctx.stroke();
+      ctx.beginPath();ctx.moveTo(graphX+graphW+15,yTop);ctx.lineTo(graphX+graphW+15,yBot);ctx.stroke();
+      ctx.fillStyle='#1565c0';ctx.font='bold 10px Microsoft YaHei';
+      ctx.fillText('Δx₀='+(centralHalf*2).toFixed(1)+'mm',graphX+graphW+18,(yTop+yBot)/2+4);
+    }
+
+    // Formula
+    ctx.fillStyle='#1a237e';ctx.font='bold 14px Microsoft YaHei';
+    ctx.fillText('暗纹: a·sinθ = kλ  (k=1,2,3…)',slx+20,55);
+    ctx.fillText('中央明纹宽度 = 2Lλ/a = '+(2*L*lamM/aM*1e3).toFixed(1)+'mm',slx+20,75);
+  }
+
+  draw();
+  window.updateSingle=function(){
+    a=parseFloat(document.getElementById('s-a').value);
+    lambda=parseInt(document.getElementById('s-lambda').value);
+    document.getElementById('s-a-v').textContent=a.toFixed(1);
+    document.getElementById('s-lambda-v').textContent=lambda+'nm';
+    draw();
+  };
+})();
+</script>
+
+</body>
+</html>
